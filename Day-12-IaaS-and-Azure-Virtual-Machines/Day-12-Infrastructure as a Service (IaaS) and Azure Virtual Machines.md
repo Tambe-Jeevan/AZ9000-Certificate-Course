@@ -45,6 +45,8 @@ You install Windows Server or Ubuntu and configure everything yourself.
 This is called an on-premises infrastructure.
 
 Option B: Rent infrastructure from a cloud provider
+<img width="1536" height="1024" alt="1" src="https://github.com/user-attachments/assets/39818e5b-347a-4ed3-8a83-487ef95fce43" />
+
 
 Instead of purchasing physical servers, you rent virtual machines, storage and networking from Microsoft Azure.
 
@@ -84,12 +86,7 @@ Let's say a company wants a Windows Server for its internal application.
 
 In Azure, it can create an Azure Virtual Machine.
 
-
-
-
-
-
-
+<img width="1115" height="700" alt="2" src="https://github.com/user-attachments/assets/3e2336c9-4a72-4f68-b5fb-3e8c45f51f41" />
 
 learn.microsoft.com
 
@@ -186,11 +183,6 @@ In IaaS, the responsibilities are shared.
 
 
 
-
-
-
-
-
 datadoghq.com
 
 
@@ -212,11 +204,6 @@ Microsoft manages the underlying cloud infrastructure. You manage the guest oper
 There are additional shared security responsibilities, so this table is a simplified learning example.
 Part 4 — Your Hyper-V VM versus Azure VM
 This is where your practical learning becomes valuable.
-
-
-
-
-
 
 
 
@@ -250,13 +237,7 @@ Open Hyper-V Manager.
 1. Right-click LAB-DC01.
 2. Select Settings.
 3. Inspect the following settings.
-
-
-
-
-
-
-
+![Uploading 5.jpg…]()
 
 guru-solutions.net
 
@@ -310,11 +291,6 @@ We're learning how to inspect a virtual computer's resources programmatically, r
 
 This is useful in real IT administration.
 Lab 4: Understand the Azure VM creation process without deploying anything
-
-
-
-
-
 
 
 
